@@ -39,5 +39,8 @@ category: String `
 ## Class Diagram 
 
  
+<img width="770" height="487" alt="image" src="https://github.com/user-attachments/assets/cb687b0a-a5eb-420e-9b10-1f262d45c956" />
+
 
 ## Sequence Diagram  
+
