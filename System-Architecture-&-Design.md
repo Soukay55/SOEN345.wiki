@@ -1,6 +1,7 @@
 ## Architecture Diagram 
 
-Our application follows a Mobile Backend as a Service (mBaaS) architecture as we don’t have a server and are communicating directly with the cloud database using the Firebase SDK.  
+Our application follows a Model View Controller architecture as we plan on having activities in our views (UI), our models are Java classes, and there are small utility classes on the side without a seperate repository or service layer. 
+
 
 ## Database Design 
 
