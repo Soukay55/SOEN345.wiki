@@ -1,7 +1,16 @@
 ## Architecture Diagram 
 
-Our application follows a Model View Controller architecture as we plan on having activities in our views (UI), our models are Java classes, and there are small utility classes on the side without a seperate repository or service layer. 
+Our application follows a Model View Controller architecture as we have activities in our views (UI), our models are Java classes, and there are small utility classes on the side without a separate repository or service layer. 
 
+<img width="794" height="553" alt="Screenshot 2026-03-25 at 3 33 07 PM (1)" src="https://github.com/user-attachments/assets/bdef7ce1-b528-4add-8376-db729f3fab5d" />
+
+Here is an overview of the dataflow in our application:
+1. EventListActivity -> open ReservationActivity with eventId.
+2. ReservationActivity attaches addSnapshotListener to events/{eventId} for realtime display.
+3. User submits ticket count -> local validation (positive, availability via ReservationValidator) then Firestore transaction:
+- read event doc
+- if enough remaining -> create reservations/{newId} and update events/{eventId}.remainingTickets -= requested
+4. On success -> confirmation dialog and return to EventListActivity. EventListActivity currently reloads in onResume().
 
 ## Database Design 
 
