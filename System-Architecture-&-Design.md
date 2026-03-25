@@ -33,6 +33,8 @@ category: String `
 ## Use Case Diagram 
 
  
+<img width="514" height="624" alt="image" src="https://github.com/user-attachments/assets/fef6ad97-ab9d-4e9d-bcb8-bc1eb3fb2526" />
+
 
 ## Class Diagram 
 
