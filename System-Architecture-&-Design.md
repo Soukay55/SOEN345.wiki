@@ -44,9 +44,6 @@ category: String `
 
 ## Sequence Diagram  
 
-<img width="4000" height="1120" alt="image" src="https://github.com/user-attachments/assets/3a74eb9a-49a6-418f-950c-52e61c851e64" />
-<img width="2092" height="999" alt="image" src="https://github.com/user-attachments/assets/8880f596-0a86-4289-aa46-ff4fea389dce" />
-<img width="2082" height="791" alt="image" src="https://github.com/user-attachments/assets/8cbd2db0-eb12-4ffc-aa49-b2a7e47d41bf" />
-<img width="2078" height="845" alt="image" src="https://github.com/user-attachments/assets/ec66b5fe-b4ef-47a0-9246-0c665390271b" />
+
 
 
