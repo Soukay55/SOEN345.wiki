@@ -12,9 +12,9 @@ For integration tests, the tools that will be used are Espresso and Firebase. Th
 - Database read upon information fetch  
 - Role-based Integration 
 
-## System Testing  
+## Functional Testing  
 
-For system testing, the tool that will be used is Espresso. The tests will focus on ensuring that the application meets the functional requirements previously defined.  
+For Functional testing, the tool that will be used is Espresso. The tests will focus on ensuring that the application meets the functional requirements previously defined.  
 
 ## Acceptance Testing  
 
