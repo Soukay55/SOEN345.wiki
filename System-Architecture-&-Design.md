@@ -45,5 +45,6 @@ category: String `
 ## Sequence Diagram  
 
 
+<img width="1848" height="605" alt="image" src="https://github.com/user-attachments/assets/f84e224f-a350-45f5-9e9d-e96cfa72b306" />
 
 
